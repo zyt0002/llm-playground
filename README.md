@@ -190,5 +190,5 @@ CHROMIUM=/usr/bin/chromium npm run browser
 
 - **在线体验**：[https://zyt0002.github.io/llm-playground/](https://zyt0002.github.io/llm-playground/)
 - **项目仓库**：[zyt0002/llm-playground](https://github.com/zyt0002/llm-playground)（欢迎 Star 或提交 Issue 交流）
-- **GitHub 主页**：[@zyt0002](https://github.com/zyt0002)
+- **维护者主页**：[https://zyt0002.github.io/](https://zyt0002.github.io/) · GitHub [@zyt0002](https://github.com/zyt0002)
 

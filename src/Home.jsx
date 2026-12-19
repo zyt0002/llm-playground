@@ -398,8 +398,8 @@ export default function Home({ labs, groups, go, done, recent, papers, openPaper
             GitHub 仓库
             <ArrowUpRight size={14} />
           </a>
-          <a href="https://github.com/zyt0002" target="_blank" rel="noreferrer">
-            维护者主页 @zyt0002
+          <a href="https://zyt0002.github.io/" target="_blank" rel="noreferrer">
+            维护者主页
             <ArrowUpRight size={14} />
           </a>
           <a href="./THIRD-PARTY.txt" target="_blank" rel="noreferrer">
