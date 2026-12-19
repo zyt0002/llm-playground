@@ -185,3 +185,10 @@ CHROMIUM=/usr/bin/chromium npm run browser
 - [ReAct](https://arxiv.org/abs/2210.03629) · [HumanEval / Pass@k](https://arxiv.org/abs/2107.03374) · [LLM-as-a-Judge](https://arxiv.org/abs/2306.05685)
 
 第三方前端组件声明见 [THIRD-PARTY.txt](public/THIRD-PARTY.txt)。
+
+## 在线部署与更多项目
+
+- **在线体验**：[https://zyt0002.github.io/llm-playground/](https://zyt0002.github.io/llm-playground/)
+- **项目仓库**：[zyt0002/llm-playground](https://github.com/zyt0002/llm-playground)（欢迎 Star 或提交 Issue 交流）
+- **GitHub 主页**：[@zyt0002](https://github.com/zyt0002)
+

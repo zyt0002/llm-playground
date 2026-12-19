@@ -327,6 +327,35 @@
 .hm-reading button > svg {
   margin-left: auto;
 }
+.hm-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  padding-top: 20px;
+  margin-top: 4px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+.hm-footer-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.hm-footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.hm-footer-links a:hover {
+  color: var(--accent);
+}
 @media (min-width: 981px) and (max-width: 1100px) {
   .topbar nav {
     gap: 15px;

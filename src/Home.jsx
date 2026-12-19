@@ -391,6 +391,22 @@ export default function Home({ labs, groups, go, done, recent, papers, openPaper
           </div>
         </section>
       </div>
+      <footer className="hm-footer">
+        <span>LLM Playground · 中文大语言模型交互实验室</span>
+        <div className="hm-footer-links">
+          <a href="https://github.com/zyt0002/llm-playground" target="_blank" rel="noreferrer">
+            GitHub 仓库
+            <ArrowUpRight size={14} />
+          </a>
+          <a href="https://github.com/zyt0002" target="_blank" rel="noreferrer">
+            维护者主页 @zyt0002
+            <ArrowUpRight size={14} />
+          </a>
+          <a href="./THIRD-PARTY.txt" target="_blank" rel="noreferrer">
+            第三方许可
+          </a>
+        </div>
+      </footer>
     </div>
   )
 }
