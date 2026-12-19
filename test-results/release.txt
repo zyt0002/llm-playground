@@ -1,0 +1,8 @@
+PASS: all 36 static files match dist/ exactly
+PASS: embedded resources .png 11
+PASS: embedded resources .woff2 20
+PASS: embedded resources .svg 1
+PASS: all figures included in attribution list
+PASS: source archive integrity
+PASS: home route and resume after completed lesson
+PASS: final HTTP build, corrected MoE link, KaTeX fonts and selected equations

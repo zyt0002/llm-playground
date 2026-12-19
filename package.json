@@ -1,0 +1,27 @@
+{
+  "name": "llm-playground",
+  "version": "1.1.0",
+  "description": "中文大语言模型交互实验室",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "dev": "vite",
+    "build": "vite build",
+    "offline": "npm run build && node scripts/offline.js",
+    "browser": "node tests/browser.js",
+    "format": "prettier --write src tests scripts index.html vite.config.js"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "katex": "^0.19.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  }
+}

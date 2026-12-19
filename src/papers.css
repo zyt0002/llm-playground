@@ -1,0 +1,168 @@
+.pp-list > p {
+  margin: 6px 0 22px;
+}
+.pp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+.pp-grid button {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  gap: 9px;
+  padding: 0 0 16px;
+  overflow: hidden;
+}
+.pp-grid button:hover {
+  border-color: var(--accent);
+}
+.pp-grid img {
+  width: 100%;
+  height: 216px;
+  object-fit: contain;
+  background: white;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.pp-grid h3 {
+  font-size: 16px;
+  padding: 8px 18px 0;
+}
+.pp-grid p {
+  font-size: 12px;
+  padding: 0 18px;
+}
+.modal[aria-label='论文图解'] {
+  width: min(880px, 94vw);
+}
+.modal[aria-label='原理讲解'] {
+  width: min(700px, 94vw);
+}
+.pp-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  padding: 18px 24px 24px;
+}
+.pp-detail > p {
+  color: var(--ink);
+  line-height: 1.85;
+}
+.pp-figure {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  max-height: 54vh;
+  overflow: auto;
+}
+.pp-figure img {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  max-height: 49vh;
+  padding: 14px;
+}
+.pp-figure img.zoom {
+  width: max(100%, 1150px);
+  max-height: none;
+}
+.pp-cite {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.pp-cite a,
+.pp-sources a {
+  text-decoration: none;
+}
+.pp-cite a:hover,
+.pp-sources a:hover {
+  text-decoration: underline;
+}
+.pp-cite svg {
+  vertical-align: middle;
+}
+.pp-sources {
+  display: grid;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.pp-sources a,
+.pp-sources button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 7px;
+  font-size: 13px;
+}
+.pp-sources button {
+  background: var(--soft);
+  padding: 9px;
+  border-radius: 10px;
+  gap: 13px;
+}
+.pp-sources button:hover {
+  color: var(--accent);
+}
+.pp-sources button svg {
+  margin-left: auto;
+  margin-right: 6px;
+}
+.pp-sources small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.pp-sources img {
+  width: 80px;
+  height: 56px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  object-fit: contain;
+}
+.pp-links {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.pp-links span {
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pp-links button {
+  font-size: 13px;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.pp-links button:hover {
+  text-decoration: underline;
+}
+@media (max-width: 960px) {
+  .pp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 580px) {
+  .pp-grid {
+    grid-template-columns: 1fr;
+  }
+  .pp-detail {
+    padding: 15px;
+  }
+  .pp-grid img {
+    height: 180px;
+  }
+}

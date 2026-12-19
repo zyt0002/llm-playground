@@ -1,0 +1,10 @@
+
+> llm-playground@1.1.0 browser
+> node tests/browser.js
+
+PASS: homepage temperature, classics/research, 11 original figures and navigation
+PASS: 20 decoder nodes, cross entropy, sampling, quantization
+PASS: attention, playback, progress, search, BPE, SFT, LoRA, DPO, GRPO, Softmax, parallelism, agent
+PASS: all 34 lessons at 1366 px
+PASS: all 34 lessons at 390 px
+PASS: 267 seek positions, no console or page errors

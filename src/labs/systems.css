@@ -1,0 +1,612 @@
+.sys-gap {
+  margin-top: 16px;
+}
+.sys-options.row {
+  gap: 6px;
+}
+.sys-options .btn {
+  min-height: 32px;
+  padding: 6px 11px;
+}
+.sys-slider {
+  display: grid;
+  min-width: 0;
+  gap: 10px;
+  font-size: 13px;
+}
+.sys-slider b {
+  font-size: 14px;
+}
+.sys-editor {
+  display: grid;
+  align-items: center;
+  gap: 24px;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  border-radius: 12px;
+  padding: 18px;
+  background: var(--soft);
+  font-size: 13px;
+}
+.sys-eq {
+  font-family: var(--mono);
+  line-height: 1.8;
+}
+.sys-grid {
+  width: 100%;
+  font-size: 13px;
+  border-spacing: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.sys-grid :is(td, th) {
+  text-align: center;
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.sys-grid td {
+  font-family: var(--mono);
+}
+.sys-grid th {
+  text-align: left;
+  color: var(--muted);
+  font-weight: 500;
+}
+.sys-grid thead th:not(:first-child) {
+  text-align: center;
+}
+.sys-grid button {
+  width: 100%;
+}
+.sys-grid td:has(button):hover {
+  background: var(--soft);
+}
+.sys-grid .sys-picked {
+  background: var(--tint);
+  color: var(--accent);
+  font-weight: 650;
+}
+.sys-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.sys-metric strong {
+  display: block;
+  font-size: 20px;
+  line-height: 1.35;
+  margin-top: 4px;
+}
+.sys-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.sys-key i {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+}
+.sys-stackbar,
+.sys-track {
+  display: flex;
+  height: 24px;
+  background: var(--soft);
+  overflow: hidden;
+  border-radius: 6px;
+}
+.sys-stackbar > div,
+.sys-track > div {
+  transition: width 0.28s ease;
+}
+.sys-track {
+  height: 13px;
+  border-radius: 5px;
+  margin-top: 6px;
+}
+.sys-track > div {
+  border-radius: 5px;
+}
+.sys-quant,
+.sys-loss {
+  display: block;
+  width: 100%;
+  max-height: 285px;
+  font-size: 13px;
+  font-family: var(--mono);
+  margin: 14px auto;
+}
+.sys-quant {
+  min-width: 530px;
+}
+.sys-quant g[role] {
+  cursor: pointer;
+}
+.sys-quant g[role]:hover > rect:first-child {
+  fill: var(--tint);
+}
+.sys-quant rect {
+  transition:
+    y 0.18s,
+    height 0.18s,
+    fill 0.18s;
+}
+.sys-loss {
+  font-size: 12px;
+}
+.sys-bars {
+  display: grid;
+  gap: 22px;
+  margin: 28px 0;
+}
+.sys-duo {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) 58px;
+  gap: 3px 12px;
+  align-items: center;
+}
+.sys-duo .sys-track {
+  margin: 0;
+  height: 17px;
+}
+.sys-duo strong {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  grid-row: span 2;
+}
+.sys-duo .mono {
+  font-size: 13px;
+  text-align: right;
+}
+.sys-memory-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 14px;
+}
+.sys-budget {
+  position: relative;
+  margin: 30px 0;
+  display: grid;
+  gap: 25px;
+  padding-top: 14px;
+}
+.sys-limit {
+  position: absolute;
+  top: 0;
+  bottom: -5px;
+  width: 1px;
+  transform: translateX(-1px);
+  border-left: 1px dashed var(--red);
+  pointer-events: none;
+}
+.sys-limit span {
+  position: absolute;
+  left: -1px;
+  top: -21px;
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translateX(-100%);
+  color: var(--red);
+}
+.sys-phases {
+  display: grid;
+  gap: 4px;
+}
+.sys-phases button {
+  display: grid;
+  text-align: left;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--muted);
+  padding: 8px;
+  border-top: 3px solid var(--line);
+}
+.sys-phases button:hover {
+  background: var(--soft);
+}
+.sys-phases button.sys-current {
+  border-top-color: var(--accent);
+  color: var(--accent);
+  background: linear-gradient(var(--tint), transparent);
+}
+.sys-phases button.sys-past {
+  border-top-color: var(--green);
+}
+.sys-phases .mono {
+  font-size: 12px;
+}
+.sys-racks {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 23% minmax(0, 1fr);
+  align-items: center;
+  min-height: 244px;
+  padding: 24px max(6%, 20px);
+  margin: 18px 0;
+  border-radius: 12px;
+  background-color: var(--soft);
+  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+.sys-worker {
+  --sys-hue: var(--accent);
+  color: var(--sys-hue);
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  background: var(--panel);
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--sys-hue) 32%, transparent);
+  padding: 18px 8px;
+  box-shadow: 0 4px 14px #29325509;
+}
+.sys-worker-1 {
+  --sys-hue: var(--blue);
+  grid-column: 3;
+  grid-row: 1;
+}
+.sys-wire {
+  grid-column: 2;
+  grid-row: 1;
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+  font-weight: 550;
+}
+.sys-wire svg {
+  display: block;
+  width: 100%;
+}
+.sys-wire:not(.sys-live) svg {
+  opacity: 0.3;
+  stroke-dasharray: 4 5;
+}
+.sys-wire.sys-live {
+  color: var(--accent);
+}
+.sys-wire.sys-live circle {
+  animation: sys-forward 0.9s ease-in-out both;
+}
+.sys-wire.sys-live circle:last-child {
+  animation-name: sys-reverse;
+}
+@keyframes sys-forward {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(145px);
+  }
+}
+@keyframes sys-reverse {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-145px);
+  }
+}
+.sys-memory,
+.sys-state {
+  font-family: var(--mono);
+  text-align: center;
+}
+.sys-memory {
+  font-size: 13px;
+  color: var(--text);
+}
+.sys-state {
+  font-size: 17px;
+  font-weight: 650;
+  width: 90%;
+  padding: 10px 4px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--sys-hue) 10%, transparent);
+  animation: sys-update 0.24s both;
+}
+@keyframes sys-update {
+  from {
+    transform: translateY(4px);
+    opacity: 0.2;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.sys-schedule {
+  display: grid;
+  gap: 5px;
+  align-items: center;
+  text-align: center;
+}
+.sys-schedule button {
+  font: 600 13px var(--mono);
+  min-height: 34px;
+}
+.sys-schedule .sys-slot {
+  --sys-hue: var(--muted);
+  padding: 14px 5px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  color: var(--sys-hue);
+  background: color-mix(in srgb, var(--sys-hue) 11%, transparent);
+}
+.sys-schedule .sys-front {
+  --sys-hue: var(--accent);
+}
+.sys-schedule .sys-back {
+  --sys-hue: var(--green);
+}
+.sys-schedule .sys-idle {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--soft),
+    var(--soft) 3px,
+    var(--line) 3px,
+    var(--line) 4px
+  );
+}
+.sys-schedule .sys-slot:hover,
+.sys-schedule .sys-now {
+  border-color: var(--sys-hue);
+}
+.sys-schedule .sys-now {
+  box-shadow: inset 0 -3px var(--sys-hue);
+}
+.sys-pipe-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.sys-cell {
+  background: var(--soft);
+  padding: 16px;
+  border-radius: 11px;
+}
+.sys-cell p {
+  margin-top: 10px;
+  animation: sys-update 0.24s both;
+}
+.sys-flow {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 24px 0;
+}
+.sys-flow > div {
+  display: grid;
+  position: relative;
+  flex: 1;
+  gap: 8px;
+  justify-items: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.sys-flow > div > div {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--sys-hue);
+  transition: 0.25s;
+}
+.sys-flow > div.sys-present {
+  color: var(--sys-hue);
+  font-weight: 650;
+}
+.sys-flow > div.sys-present > div {
+  background: var(--sys-hue);
+  color: var(--panel);
+  border-color: transparent;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--sys-hue) 14%, transparent);
+  transform: translateY(-3px);
+}
+.sys-divider {
+  position: absolute;
+  left: -50%;
+  width: 100%;
+  border-top: 1px dashed var(--border);
+  top: 26px;
+  z-index: 0;
+  pointer-events: none;
+}
+.sys-flow > div > div {
+  z-index: 1;
+}
+.sys-call {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 12px;
+  padding: 16px 20px;
+  background: color-mix(in srgb, var(--sys-hue) 9%, transparent);
+  color: var(--sys-hue);
+  animation: sys-update 0.25s both;
+}
+.sys-call p {
+  margin-top: 4px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.sys-trace {
+  display: grid;
+  gap: 5px;
+}
+.sys-trace button {
+  display: flex;
+  text-align: left;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 9px;
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.sys-trace strong {
+  color: var(--text);
+  font-weight: 600;
+}
+.sys-trace svg {
+  margin-top: 2px;
+}
+.sys-trace button:hover {
+  background: var(--soft);
+}
+.sys-trace button.sys-selected {
+  background: var(--tint);
+  color: var(--text);
+}
+.sys-attempts {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.sys-attempts button {
+  aspect-ratio: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  background: var(--soft);
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-height: 32px;
+  font: 500 13px var(--mono);
+}
+.sys-attempts button.sys-pass {
+  background: color-mix(in srgb, var(--green) 11%, transparent);
+  color: var(--green);
+  border-color: color-mix(in srgb, var(--green) 45%, transparent);
+}
+.sys-attempts button:hover {
+  border-color: var(--green);
+}
+.sys-probability {
+  height: 182px;
+  display: flex;
+  gap: 2px;
+  margin: 23px 0 36px;
+  background: repeating-linear-gradient(var(--line) 0 1px, transparent 1px 25%);
+  border-bottom: 1px solid var(--line);
+}
+.sys-probability button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  color: var(--muted);
+}
+.sys-probability span {
+  width: 100%;
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+  border-radius: 4px 4px 0 0;
+  transition: 0.24s;
+}
+.sys-probability small {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -25px;
+  font: 11px var(--mono);
+}
+.sys-probability button:hover span,
+.sys-probability .sys-current span {
+  background: var(--accent);
+}
+.sys-probability .sys-current {
+  color: var(--accent);
+}
+.sys-answer {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--soft);
+  padding: 14px;
+}
+.sys-answer + .sys-answer {
+  margin-top: 8px;
+}
+@media (max-width: 760px) {
+  .sys-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sys-memory-controls,
+  .sys-editor,
+  .sys-pipe-info {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .sys-duo {
+    grid-template-columns: 54px minmax(0, 1fr) 52px;
+    gap: 2px 6px;
+  }
+  .sys-quant {
+    max-height: 220px;
+  }
+  .sys-options .btn {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+  .sys-racks {
+    padding: 12px 0;
+    grid-template-columns: minmax(0, 1fr) 20% minmax(0, 1fr);
+    min-height: auto;
+  }
+  .sys-wire {
+    font-size: 11px;
+  }
+  .sys-wire .small {
+    display: none;
+  }
+  .sys-state {
+    font-size: 13px;
+    width: 100%;
+    padding: 8px 1px;
+  }
+  .sys-worker {
+    padding: 12px 5px;
+  }
+  .sys-memory {
+    font-size: 11px;
+  }
+  .sys-flow > div > div {
+    width: 40px;
+    height: 40px;
+  }
+  .sys-flow > div {
+    font-size: 12px;
+  }
+  .sys-divider {
+    top: 20px;
+  }
+  .sys-call {
+    padding: 14px 12px;
+    gap: 10px;
+  }
+}
+@media (max-width: 480px) {
+  .sys-probability button:nth-child(even):not(:last-child) small {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .sys-phases {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  .sys-phases button {
+    font-size: 12px;
+    padding: 5px;
+  }
+}

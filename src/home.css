@@ -1,0 +1,504 @@
+.landing main {
+  margin-left: 0;
+}
+.landing aside,
+.landing .reopen {
+  display: none;
+}
+.home {
+  display: grid;
+  gap: 34px;
+  grid-template-columns: minmax(0, 1fr);
+  padding-bottom: 34px;
+}
+.hm-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: white;
+  border-radius: 23px;
+  background:
+    radial-gradient(ellipse at 48% 110%, #5f35c8a6, transparent 58%),
+    radial-gradient(ellipse at 74% 54%, #28479a99, transparent 52%),
+    linear-gradient(106deg, #191737 0%, #211951 53%, #121737 100%);
+  box-shadow: 0 6px 16px #2920590a;
+}
+.hm-hero:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(#b7c2ff47 0.7px, transparent 1px) 0 0/22px 22px;
+  mask-image: linear-gradient(90deg, transparent 0%, black);
+  pointer-events: none;
+}
+.hm-intro {
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+  padding: 49px 0 49px 4.4%;
+  pointer-events: none;
+}
+.hm-kicker {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #d3cbff;
+}
+.hm-kicker i {
+  display: block;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #9b91cd;
+}
+.hm-intro h1 {
+  font-size: clamp(36px, 3.4vw, 49px);
+  font-weight: 720;
+  color: #fff;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+  margin: 13px 0 10px;
+}
+.hm-intro p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #d9dbef;
+}
+.hm-intro .row {
+  margin-top: 29px;
+  gap: 14px;
+}
+.hm-intro button {
+  pointer-events: auto;
+  height: 43px;
+  font-size: 14px;
+  padding: 0 19px;
+  background: #ffffff0e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 10px;
+  border: 1px solid #ffffff47;
+  font-weight: 550;
+}
+.hm-intro .hm-primary {
+  background: white;
+  color: #342480;
+  border-color: #fff;
+}
+.hm-intro button:hover {
+  background: #ffffff21;
+}
+.hm-intro button.hm-primary:hover {
+  background: #e2e1ff;
+}
+.hm-surface {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 69%;
+  height: 100%;
+}
+.hm-surface canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  mask-image: linear-gradient(90deg, transparent 0%, #0002 10%, black 36%);
+}
+.hm-adjust,
+.hm-explain {
+  position: absolute;
+  right: 25px;
+  bottom: 22px;
+  background: #161430a9;
+  backdrop-filter: blur(12px);
+  border: 1px solid #ded9ff42;
+  border-radius: 12px;
+  color: #f2f0ff;
+  padding: 9px 13px;
+  font-size: 12px;
+}
+.hm-explain {
+  width: min(290px, 90%);
+  bottom: 74px;
+  line-height: 1.75;
+  background: #0e0d2bee;
+}
+.hm-adjust,
+.hm-adjust label,
+.hm-adjust button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hm-adjust label {
+  white-space: nowrap;
+}
+.hm-adjust input[type='range'] {
+  width: 96px;
+  height: 4px;
+  accent-color: #c2b9ff;
+}
+.hm-adjust b {
+  font: 13px var(--mono);
+}
+.hm-adjust > svg,
+.hm-adjust button {
+  color: #c8bfff;
+}
+.hm-heading {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 0 0 17px;
+}
+.hm-heading h2,
+.hm-heading > button {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.hm-heading h2 {
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+.hm-heading h2 > svg {
+  color: var(--accent);
+  width: 21px;
+}
+.hm-heading > button,
+.hm-pager {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+.hm-heading > button:hover,
+.hm-pager button:hover,
+.hm-reading button:hover b,
+.hm-route button:hover b {
+  color: var(--accent);
+}
+.hm-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--line);
+  background: color-mix(in srgb, var(--line) 65%, transparent);
+  padding: 3px;
+  border-radius: 9px;
+}
+.hm-tabs button {
+  font-size: 13px;
+  padding: 4px 13px;
+  border-radius: 7px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.hm-tabs .sel {
+  color: var(--accent);
+  background: var(--panel);
+  box-shadow: 0 1px 4px #16163d12;
+}
+.hm-pager {
+  display: flex;
+  gap: 8px;
+}
+.hm-pager button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  box-shadow: var(--shadow);
+}
+.hm-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 21px;
+}
+.hm-highlights > button {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  text-align: left;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s;
+}
+.hm-highlights > button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px #3b306915;
+  border-color: color-mix(in srgb, var(--accent) 22%, var(--line));
+}
+.hm-thumb {
+  width: 100%;
+  background-color: color-mix(in srgb, var(--hue) 10%, var(--panel));
+  background-image: radial-gradient(color-mix(in srgb, var(--hue) 18%, transparent) 0.65px, transparent 1px);
+  background-size: 14px 14px;
+  height: 145px;
+  position: relative;
+}
+.hm-thumb > svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.35s;
+}
+.hm-highlights > button:hover svg {
+  transform: scale(1.05);
+}
+.hm-card-info {
+  width: 100%;
+  padding: 17px 21px 19px;
+}
+.hm-card-info h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 17px;
+  font-weight: 650;
+}
+.hm-card-info h3 svg {
+  color: var(--muted);
+}
+.hm-card-info p,
+.hm-reading p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 5px;
+  line-height: 1.7;
+}
+.hm-lower {
+  display: grid;
+  grid-template-columns: 1.14fr 1fr;
+  gap: 28px;
+}
+.hm-route.panel,
+.hm-reading.panel {
+  padding: 5px 22px;
+}
+.hm-route button,
+.hm-reading button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;
+  width: 100%;
+  min-height: 53px;
+  color: var(--muted);
+}
+.hm-route button + button,
+.hm-reading button + button {
+  border-top: 1px solid var(--line);
+}
+.hm-route button svg:first-of-type {
+  color: var(--accent);
+}
+.hm-route b,
+.hm-reading b {
+  color: var(--text);
+  font-weight: 550;
+}
+.hm-route button span {
+  margin-left: auto;
+  font: 12px var(--mono);
+}
+.hm-reading button {
+  min-height: 119px;
+  gap: 18px;
+}
+.hm-reading img {
+  width: 112px;
+  height: 74px;
+  object-fit: contain;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px;
+}
+.hm-reading button > svg {
+  margin-left: auto;
+}
+@media (min-width: 981px) and (max-width: 1100px) {
+  .topbar nav {
+    gap: 15px;
+  }
+  .find {
+    width: 164px;
+    margin-right: 3px;
+  }
+}
+@media (max-width: 980px) {
+  .landing.show-menu aside {
+    display: flex;
+  }
+  .hm-intro p {
+    max-width: 310px;
+  }
+  .hm-intro {
+    padding-block: 36px;
+  }
+  .hm-lower {
+    grid-template-columns: 1fr;
+  }
+  .hm-highlights {
+    gap: 13px;
+  }
+  .hm-card-info {
+    padding: 15px;
+  }
+  .hm-thumb {
+    height: 123px;
+  }
+  .hm-intro h1 {
+    font-size: 34px;
+  }
+  .hm-surface {
+    width: 61%;
+  }
+  .topbar nav {
+    gap: 14px;
+    margin-left: 20px;
+  }
+  .topbar nav button {
+    gap: 4px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 740px) {
+  .home {
+    gap: 24px;
+  }
+  .hm-intro {
+    padding: 25px 22px 168px;
+  }
+  .hm-intro h1 {
+    font-size: 29px;
+    margin: 9px 0 7px;
+  }
+  .hm-intro p {
+    font-size: 14px;
+  }
+  .hm-intro .row {
+    margin-top: 15px;
+    gap: 9px;
+  }
+  .hm-intro button {
+    font-size: 13px;
+    height: 37px;
+    padding-inline: 13px;
+  }
+  .hm-surface {
+    width: 100%;
+    top: auto;
+    bottom: 0;
+    height: 190px;
+  }
+  .hm-surface canvas {
+    mask-image: none;
+  }
+  .hm-adjust {
+    right: 14px;
+    bottom: 12px;
+    gap: 7px;
+    padding: 6px 10px;
+  }
+  .hm-explain {
+    right: 14px;
+    bottom: 54px;
+  }
+  .hm-heading {
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .hm-heading h2 {
+    font-size: 17px;
+    gap: 6px;
+  }
+  .hm-heading h2 > svg {
+    width: 17px;
+  }
+  .hm-tabs button {
+    font-size: 12px;
+    padding: 3px 8px;
+  }
+  .hm-pager {
+    gap: 4px;
+  }
+  .hm-pager button {
+    width: 28px;
+    height: 28px;
+  }
+  .hm-highlights {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+  .hm-highlights > button {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .hm-thumb {
+    width: 36%;
+    flex: none;
+    height: auto;
+    display: flex;
+    align-items: center;
+  }
+  .hm-thumb svg {
+    height: auto;
+    transform: scale(1.07);
+  }
+  .hm-card-info {
+    padding: 12px 14px;
+  }
+  .hm-card-info h3 {
+    font-size: 15px;
+  }
+  .hm-card-info p {
+    font-size: 12px;
+  }
+  .hm-route.panel,
+  .hm-reading.panel {
+    padding: 3px 14px;
+  }
+  .hm-reading button {
+    min-height: 95px;
+    gap: 11px;
+  }
+  .hm-reading img {
+    width: 76px;
+    height: 58px;
+  }
+  .hm-reading p {
+    font-size: 11px;
+  }
+  .hm-route button {
+    gap: 9px;
+  }
+}
+@media (max-width: 380px) {
+  .hm-heading h2 svg {
+    display: none;
+  }
+  .hm-heading {
+    gap: 7px;
+  }
+  .hm-pager button {
+    width: 24px;
+    height: 26px;
+  }
+  .hm-tabs button {
+    padding-inline: 6px;
+  }
+  .hm-intro button {
+    padding-inline: 11px;
+  }
+}

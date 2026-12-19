@@ -1,0 +1,59 @@
+.tex-view {
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+.tex-view .katex {
+  font-size: 1.12em;
+  color: inherit;
+}
+.tex-view.tex-block {
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 5px 1px;
+  font-size: 15px;
+}
+.tex-view > .katex-display {
+  margin: 0.3em 0;
+  min-width: 100%;
+  width: max-content;
+}
+.tex-view > .katex-display > .katex {
+  min-width: 100%;
+  width: max-content;
+}
+.reading .math-panel {
+  background: linear-gradient(120deg, var(--soft), color-mix(in srgb, var(--tint) 60%, var(--soft)));
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: var(--text);
+}
+.math-panel .tex-block {
+  font-size: 16px;
+  padding: 7px;
+}
+.math-panel .math-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+.math-label button {
+  color: var(--accent);
+}
+@media (max-width: 600px) {
+  .tex-view.tex-block,
+  .math-panel .tex-block {
+    font-size: 13px;
+  }
+  .reading .math-panel {
+    padding: 8px;
+  }
+}
